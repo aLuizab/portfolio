@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - SRE & Cloud Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .blog-page {
+            padding-top: 100px;
+            min-height: 100vh;
+        }
+        
+        .blog-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        
+        .blog-header h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #1f2937;
+            margin-bottom: 1rem;
+        }
+        
+        .blog-header p {
+            font-size: 1.2rem;
+            color: #6b7280;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .article-full {
+            background: white;
+            border-radius: 15px;
+            padding: 3rem;
+            margin-bottom: 3rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+        
+        .article-header {
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        
+        .article-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1f2937;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        
+        .article-meta {
+            display: flex;
+            gap: 2rem;
+            color: #6b7280;
+            font-size: 1rem;
+        }
+        
+        .article-meta span {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .article-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #374151;
+        }
+        
+        .article-content h2 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: #1f2937;
+            margin: 2rem 0 1rem;
+        }
+        
+        .article-content h3 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #1f2937;
+            margin: 1.5rem 0 1rem;
+        }
+        
+        .article-content p {
+            margin-bottom: 1.5rem;
+        }
+        
+        .article-content ul, .article-content ol {
+            margin-bottom: 1.5rem;
+            padding-left: 2rem;
+        }
+        
+        .article-content li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .article-content code {
+            background: #f3f4f6;
+            padding: 0.2rem 0.4rem;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+        }
+        
+        .article-content pre {
+            background: #1f2937;
+            color: #f9fafb;
+            padding: 1.5rem;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin: 1.5rem 0;
+        }
+        
+        .article-content blockquote {
+            border-left: 4px solid #4f46e5;
+            padding-left: 1.5rem;
+            margin: 1.5rem 0;
+            font-style: italic;
+            color: #6b7280;
+        }
+        
+        .back-to-home {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #4f46e5;
+            text-decoration: none;
+            font-weight: 500;
+            margin-bottom: 2rem;
+            transition: all 0.3s ease;
+        }
+        
+        .back-to-home:hover {
+            color: #3730a3;
+            gap: 0.8rem;
+        }
+        
+        .article-navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid #e5e7eb;
+        }
+        
+        .nav-article {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #4f46e5;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-article:hover {
+            color: #3730a3;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h2><i class="fas fa-cloud"></i> SRE & Cloud Engineer</h2>
+            </div>
+            <div class="language-selector">
+                <button class="lang-btn active" data-lang="pt-br">
+                    <img src="https://flagcdn.com/w20/br.png" alt="Português" width="20">
+                    <span>PT</span>
+                </button>
+                <button class="lang-btn" data-lang="en-us">
+                    <img src="https://flagcdn.com/w20/us.png" alt="English" width="20">
+                    <span>EN</span>
+                </button>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#about" class="nav-link">Sobre</a></li>
+                <li><a href="index.html#experience" class="nav-link">Experiência</a></li>
+                <li><a href="index.html#education" class="nav-link">Educação</a></li>
+                <li><a href="index.html#projects" class="nav-link">Projetos</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contato</a></li>
+                <li><a href="blog.html" class="nav-link blog-highlight">Blog</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Blog Page -->
+    <main class="blog-page">
+        <div class="container">
+            <a href="index.html#blog" class="back-to-home">
+                <i class="fas fa-arrow-left"></i> Voltar ao Portfólio
+            </a>
+            
+            <div class="blog-header">
+                <h1>Blog & Artigos</h1>
+                <p>
+                    Compartilho conhecimentos sobre SRE, Cloud Engineering, DevOps e as melhores práticas 
+                    para construir sistemas resilientes e escaláveis.
+                </p>
+            </div>
+
+            <!-- Article 1 -->
+            <article id="article-1" class="article-full">
+                <div class="article-header">
+                    <h1 class="article-title">Implementando SRE: Da Teoria à Prática</h1>
+                    <div class="article-meta">
+                        <span><i class="fas fa-calendar"></i> 15 Janeiro 2024</span>
+                        <span><i class="fas fa-clock"></i> 8 min de leitura</span>
+                        <span><i class="fas fa-tag"></i> SRE</span>
+                    </div>
+                </div>
+                
+                <div class="article-content">
+                    <p>
+                        Site Reliability Engineering (SRE) é mais do que uma metodologia - é uma filosofia que transforma 
+                        como organizações abordam a confiabilidade de sistemas. Neste artigo, exploramos como implementar 
+                        práticas de SRE de forma efetiva.
+                    </p>
+                    
+                    <h2>O que é SRE?</h2>
+                    <p>
+                        SRE é uma disciplina que incorpora aspectos de engenharia de software para resolver problemas 
+                        de operações e infraestrutura. Foi criada pelo Google para gerenciar sistemas de larga escala 
+                        com alta confiabilidade.
+                    </p>
+                    
+                    <h3>Princípios Fundamentais</h3>
+                    <ul>
+                        <li><strong>Error Budgets:</strong> Balanceamento entre velocidade de desenvolvimento e confiabilidade</li>
+                        <li><strong>Automação:</strong> Redução de trabalho manual repetitivo</li>
+                        <li><strong>Monitoramento:</strong> Observabilidade completa dos sistemas</li>
+                        <li><strong>Postmortems:</strong> Aprendizado contínuo com falhas</li>
+                    </ul>
+                    
+                    <h2>Implementação Prática</h2>
+                    <p>
+                        A implementação de SRE deve ser gradual e adaptada à cultura organizacional. Aqui estão os passos essenciais:
+                    </p>
+                    
+                    <h3>1. Definindo SLIs e SLOs</h3>
+                    <p>
+                        Service Level Indicators (SLIs) e Service Level Objectives (SLOs) são a base de qualquer implementação SRE:
+                    </p>
+                    
+                    <pre><code># Exemplo de SLI para latência
+latency_sli = requests_under_100ms / total_requests
+
+# SLO correspondente
+latency_slo = 99.9% # 99.9% das requisições devem ser < 100ms</code></pre>
+                    
+                    <h3>2. Estabelecendo Error Budgets</h3>
+                    <p>
+                        Error budgets permitem que equipes tomem decisões baseadas em dados sobre quando priorizar 
+                        confiabilidade versus novas funcionalidades.
+                    </p>
+                    
+                    <blockquote>
+                        "Error budgets são a ferramenta que permite equilibrar inovação e estabilidade de forma objetiva."
+                    </blockquote>
+                    
+                    <h2>Desafios Comuns</h2>
+                    <p>
+                        Durante a implementação, organizações frequentemente enfrentam:
+                    </p>
+                    
+                    <ul>
+                        <li>Resistência cultural à mudança</li>
+                        <li>Falta de ferramentas adequadas de observabilidade</li>
+                        <li>Dificuldade em definir SLIs relevantes</li>
+                        <li>Balanceamento entre automação e controle manual</li>
+                    </ul>
+                    
+                    <h2>Conclusão</h2>
+                    <p>
+                        SRE não é apenas sobre ferramentas ou processos - é sobre criar uma cultura de confiabilidade. 
+                        O sucesso vem da implementação gradual, medição constante e melhoria contínua.
+                    </p>
+                </div>
+                
+                <div class="article-navigation">
+                    <a href="#article-3" class="nav-article">
+                        <i class="fas fa-chevron-left"></i> Artigo Anterior
+                    </a>
+                    <a href="#article-2" class="nav-article">
+                        Próximo Artigo <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Article 2 -->
+            <article id="article-2" class="article-full">
+                <div class="article-header">
+                    <h1 class="article-title">Arquiteturas Cloud Resilientes</h1>
+                    <div class="article-meta">
+                        <span><i class="fas fa-calendar"></i> 10 Janeiro 2024</span>
+                        <span><i class="fas fa-clock"></i> 6 min de leitura</span>
+                        <span><i class="fas fa-tag"></i> Cloud</span>
+                    </div>
+                </div>
+                
+                <div class="article-content">
+                    <p>
+                        Construir arquiteturas cloud resilientes é fundamental para garantir alta disponibilidade 
+                        e recuperação rápida de falhas. Este artigo explora estratégias e padrões essenciais.
+                    </p>
+                    
+                    <h2>Princípios de Resiliência</h2>
+                    <p>
+                        Resiliência em cloud computing vai além de simplesmente evitar falhas - trata-se de 
+                        projetar sistemas que continuam funcionando mesmo quando componentes falham.
+                    </p>
+                    
+                    <h3>Padrões Fundamentais</h3>
+                    <ul>
+                        <li><strong>Circuit Breaker:</strong> Prevenção de cascata de falhas</li>
+                        <li><strong>Retry com Backoff:</strong> Recuperação inteligente de falhas temporárias</li>
+                        <li><strong>Bulkhead:</strong> Isolamento de recursos críticos</li>
+                        <li><strong>Timeout:</strong> Prevenção de bloqueios indefinidos</li>
+                    </ul>
+                    
+                    <p>
+                        <em>Conteúdo do artigo continua aqui... Você pode adicionar seu próprio conteúdo sobre 
+                        arquiteturas cloud resilientes.</em>
+                    </p>
+                </div>
+                
+                <div class="article-navigation">
+                    <a href="#article-1" class="nav-article">
+                        <i class="fas fa-chevron-left"></i> Artigo Anterior
+                    </a>
+                    <a href="#article-3" class="nav-article">
+                        Próximo Artigo <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Article 3 -->
+            <article id="article-3" class="article-full">
+                <div class="article-header">
+                    <h1 class="article-title">Observabilidade: Além do Monitoramento</h1>
+                    <div class="article-meta">
+                        <span><i class="fas fa-calendar"></i> 5 Janeiro 2024</span>
+                        <span><i class="fas fa-clock"></i> 10 min de leitura</span>
+                        <span><i class="fas fa-tag"></i> Observability</span>
+                    </div>
+                </div>
+                
+                <div class="article-content">
+                    <p>
+                        Observabilidade é a capacidade de entender o estado interno de um sistema baseado 
+                        em suas saídas externas. Vai muito além do monitoramento tradicional.
+                    </p>
+                    
+                    <h2>Os Três Pilares da Observabilidade</h2>
+                    <ul>
+                        <li><strong>Métricas:</strong> Dados numéricos agregados ao longo do tempo</li>
+                        <li><strong>Logs:</strong> Registros de eventos discretos</li>
+                        <li><strong>Traces:</strong> Jornada de requisições através do sistema</li>
+                    </ul>
+                    
+                    <p>
+                        <em>Conteúdo do artigo continua aqui... Você pode adicionar seu próprio conteúdo sobre 
+                        observabilidade e monitoramento.</em>
+                    </p>
+                </div>
+                
+                <div class="article-navigation">
+                    <a href="#article-2" class="nav-article">
+                        <i class="fas fa-chevron-left"></i> Artigo Anterior
+                    </a>
+                    <a href="#article-1" class="nav-article">
+                        Próximo Artigo <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Ana Luiza Primo. Todos os direitos reservados.</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/analuizaprimo/" target="_blank">LinkedIn</a>
+                    <a href="https://github.com/aLuizab" target="_blank">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

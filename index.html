@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ana Luiza Primo - Portfólio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h2><i class="fas fa-cloud"></i> SRE & Cloud Engineer</h2>
+            </div>
+            <div class="language-selector">
+                <button class="lang-btn active" data-lang="pt-br">
+                    <img src="https://flagcdn.com/w20/br.png" alt="Português" width="20">
+                    <span>PT</span>
+                </button>
+                <button class="lang-btn" data-lang="en-us">
+                    <img src="https://flagcdn.com/w20/us.png" alt="English" width="20">
+                    <span>EN</span>
+                </button>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link" data-translate="nav.about">Sobre</a></li>
+                <li><a href="#experience" class="nav-link" data-translate="nav.experience">Experiência</a></li>
+                <li><a href="#education" class="nav-link" data-translate="nav.education">Educação</a></li>
+                <li><a href="#projects" class="nav-link" data-translate="nav.projects">Projetos</a></li>
+                <li><a href="#contact" class="nav-link" data-translate="nav.contact">Contato</a></li>
+                <li><a href="blog.html" class="nav-link blog-highlight" data-translate="nav.blog">Blog</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 data-translate="hero.greeting">Olá, eu sou <span class="highlight">Ana Luiza Primo</span></h1>
+                <h2 class="hero-subtitle" data-translate="hero.title">SRE & Cloud Engineer</h2>
+                <p class="hero-description" data-translate="hero.description">
+                    Especialista em construir e manter sistemas resilientes e escaláveis. 
+                    Focada em observabilidade, automação e melhores práticas de SRE para 
+                    garantir alta disponibilidade e performance em ambientes cloud.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary" data-translate="hero.contact">Entre em Contato</a>
+                    <a href="#projects" class="btn btn-secondary" data-translate="hero.projects">Ver Projetos</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/analuizaprimo/" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/aLuizab" target="_blank" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:seu-email@exemplo.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+                
+                <!-- Certifications Section -->
+                <div class="hero-certifications">
+                    <h3 data-translate="certifications.title">Certificações</h3>
+                    <div class="certifications-badges">
+                        <div class="badge-item" data-translate-title="certifications.finops">
+                            <div class="badge-content finops">
+                                <i class="fas fa-chart-pie"></i>
+                                <span>FinOps</span>
+                            </div>
+                        </div>
+                        <div class="badge-item" data-translate-title="certifications.aws">
+                            <div class="badge-content aws">
+                                <i class="fab fa-aws"></i>
+                                <span>AWS CP</span>
+                            </div>
+                        </div>
+                        <div class="badge-item" data-translate-title="certifications.oracle">
+                            <div class="badge-content oracle">
+                                <i class="fas fa-database"></i>
+                                <span>OCI</span>
+                            </div>
+                        </div>
+                        <div class="badge-item" data-translate-title="certifications.datadog">
+                            <div class="badge-content datadog">
+                                <i class="fas fa-dog"></i>
+                                <span>Datadog</span>
+                            </div>
+                        </div>
+                        <div class="badge-item" data-translate-title="certifications.sre">
+                            <div class="badge-content sre">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>SRE BR</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-card">
+                    <div class="profile-img">
+                        <img src="https://via.placeholder.com/300x300/4f46e5/ffffff?text=AP" alt="Ana Luiza Primo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-translate="about.title">Sobre Mim</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-translate="about.description1">
+                        Sou uma SRE & Cloud Engineer apaixonada por construir sistemas resilientes e escaláveis. 
+                        Com experiência em infraestrutura cloud, observabilidade e automação, trabalho para 
+                        garantir alta disponibilidade e performance em ambientes de produção.
+                    </p>
+                    <p data-translate="about.description2">
+                        Minha jornada na tecnologia começou com desenvolvimento e evoluiu para uma especialização 
+                        em Site Reliability Engineering. Acredito que a confiabilidade é fundamental para o 
+                        sucesso de qualquer produto digital, e trabalho constantemente para implementar as 
+                        melhores práticas de SRE e DevOps.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>3+</h3>
+                            <p data-translate="about.stats.experience">Anos de Experiência</p>
+                        </div>
+                        <div class="stat">
+                            <h3>99.9%</h3>
+                            <p data-translate="about.stats.uptime">Uptime Médio</p>
+                        </div>
+                        <div class="stat">
+                            <h3>10+</h3>
+                            <p data-translate="about.stats.technologies">Tecnologias Cloud</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://via.placeholder.com/400x500/f3f4f6/4f46e5?text=Cloud+Infrastructure" alt="Cloud Infrastructure">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title" data-translate="experience.title">Experiência Profissional</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Senior SRE Engineer</h3>
+                        <h4>Empresa Atual</h4>
+                        <span class="timeline-date">2023 - Presente</span>
+                        <p>
+                            Liderança técnica em iniciativas de confiabilidade e observabilidade. 
+                            Responsável por arquitetura de monitoramento e implementação de práticas SRE.
+                        </p>
+                        <ul>
+                            <li>Implementação de SLIs/SLOs para serviços críticos</li>
+                            <li>Redução de MTTR em 60% através de automação</li>
+                            <li>Arquitetura de observabilidade com Prometheus e Grafana</li>
+                            <li>Mentoria de equipes em práticas DevOps</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Cloud Engineer</h3>
+                        <h4>Empresa Anterior</h4>
+                        <span class="timeline-date">2022 - 2023</span>
+                        <p>
+                            Especialização em infraestrutura cloud e automação de deployments. 
+                            Migração de sistemas legados para arquiteturas cloud-native.
+                        </p>
+                        <ul>
+                            <li>Migração de 15+ aplicações para AWS</li>
+                            <li>Implementação de CI/CD com GitLab e Terraform</li>
+                            <li>Redução de custos cloud em 40%</li>
+                            <li>Implementação de disaster recovery</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>DevOps Engineer</h3>
+                        <h4>Startup Tecnológica</h4>
+                        <span class="timeline-date">2021 - 2022</span>
+                        <p>
+                            Construção da infraestrutura desde o zero. Implementação de práticas 
+                            DevOps e cultura de automação em equipe ágil.
+                        </p>
+                        <ul>
+                            <li>Setup completo de infraestrutura AWS</li>
+                            <li>Implementação de monitoramento e alertas</li>
+                            <li>Automação de processos de deploy</li>
+                            <li>Estabelecimento de práticas de segurança</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title" data-translate="education.title">Formação Acadêmica</h2>
+            <div class="education-grid">
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="education-content">
+                        <h3>Bacharelado em Ciência da Computação</h3>
+                        <h4>Universidade Federal</h4>
+                        <span class="education-date">2018 - 2022</span>
+                        <p>
+                            Formação sólida em fundamentos da computação, algoritmos, estruturas de dados 
+                            e engenharia de software. Foco em sistemas distribuídos e arquitetura de software.
+                        </p>
+                        <div class="education-highlights">
+                            <span class="highlight-tag">Sistemas Distribuídos</span>
+                            <span class="highlight-tag">Algoritmos</span>
+                            <span class="highlight-tag">Redes</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <div class="education-content">
+                        <h3>FinOps Practitioner</h3>
+                        <h4>FinOps Foundation</h4>
+                        <span class="education-date">2024</span>
+                        <p>
+                            Certificação em práticas de otimização financeira em cloud computing, 
+                            cobrindo governança de custos, análise e otimização de gastos cloud.
+                        </p>
+                        <div class="education-highlights">
+                            <span class="highlight-tag">Cost Optimization</span>
+                            <span class="highlight-tag">Cloud Economics</span>
+                            <span class="highlight-tag">FinOps</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fab fa-aws"></i>
+                    </div>
+                    <div class="education-content">
+                        <h3>AWS Cloud Practitioner</h3>
+                        <h4>Amazon Web Services</h4>
+                        <span class="education-date">2023</span>
+                        <p>
+                            Certificação fundamental em AWS Cloud, cobrindo conceitos básicos de 
+                            cloud computing, serviços AWS, segurança e modelos de preços.
+                        </p>
+                        <div class="education-highlights">
+                            <span class="highlight-tag">AWS Basics</span>
+                            <span class="highlight-tag">Cloud Concepts</span>
+                            <span class="highlight-tag">Security</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <div class="education-content">
+                        <h3>Oracle Cloud Infrastructure Foundations</h3>
+                        <h4>Oracle</h4>
+                        <span class="education-date">2023</span>
+                        <p>
+                            Certificação em fundamentos da Oracle Cloud Infrastructure, 
+                            incluindo serviços core, networking, storage e compute.
+                        </p>
+                        <div class="education-highlights">
+                            <span class="highlight-tag">OCI Services</span>
+                            <span class="highlight-tag">Networking</span>
+                            <span class="highlight-tag">Storage</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fas fa-dog"></i>
+                    </div>
+                    <div class="education-content">
+                        <h3>Datadog Foundation</h3>
+                        <h4>Datadog</h4>
+                        <span class="education-date">2023</span>
+                        <p>
+                            Certificação em fundamentos da plataforma Datadog para monitoramento, 
+                            observabilidade e análise de performance de aplicações.
+                        </p>
+                        <div class="education-highlights">
+                            <span class="highlight-tag">Monitoring</span>
+                            <span class="highlight-tag">APM</span>
+                            <span class="highlight-tag">Dashboards</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="education-content">
+                        <h3>SRE Trained by Brasil Open Badge</h3>
+                        <h4>Brasil Open Badge</h4>
+                        <span class="education-date">2023</span>
+                        <p>
+                            Treinamento especializado em Site Reliability Engineering com foco 
+                            no mercado brasileiro, cobrindo práticas SRE e cultura DevOps.
+                        </p>
+                        <div class="education-highlights">
+                            <span class="highlight-tag">SRE Practices</span>
+                            <span class="highlight-tag">DevOps Culture</span>
+                            <span class="highlight-tag">Reliability</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title" data-translate="skills.title">Habilidades Técnicas</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 data-translate="skills.cloud">Cloud Platforms</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-aws"></i>
+                            <span>AWS</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-google"></i>
+                            <span>Google Cloud</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-microsoft"></i>
+                            <span>Azure</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-cloud"></i>
+                            <span>Multi-Cloud</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 data-translate="skills.devops">DevOps & SRE</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-docker"></i>
+                            <span>Docker</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-dharmachakra"></i>
+                            <span>Kubernetes</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-cube"></i>
+                            <span>Terraform</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-jenkins"></i>
+                            <span>Jenkins</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-gitlab"></i>
+                            <span>GitLab CI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 data-translate="skills.observability">Observability</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Prometheus</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Grafana</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-search"></i>
+                            <span>ELK Stack</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-bell"></i>
+                            <span>AlertManager</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-eye"></i>
+                            <span>Jaeger</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 data-translate="skills.programming">Programming</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-golang"></i>
+                            <span>Go</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-terminal"></i>
+                            <span>Bash</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-js-square"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-code"></i>
+                            <span>YAML</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projetos em Destaque</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/4f46e5/ffffff?text=Projeto+1" alt="Projeto 1">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>E-commerce Platform</h3>
+                        <p>Plataforma completa de e-commerce com painel administrativo, sistema de pagamentos e gestão de produtos.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/10b981/ffffff?text=Projeto+2" alt="Projeto 2">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Task Management App</h3>
+                        <p>Aplicativo de gerenciamento de tarefas com funcionalidades avançadas de organização e colaboração.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/f59e0b/ffffff?text=Projeto+3" alt="Projeto 3">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Weather Dashboard</h3>
+                        <p>Dashboard interativo para visualização de dados meteorológicos com gráficos e previsões.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Chart.js</span>
+                            <span class="tech-tag">API</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <h2 class="section-title">Blog & Artigos</h2>
+            <p class="blog-intro">
+                Compartilho conhecimentos sobre SRE, Cloud Engineering, DevOps e as melhores práticas 
+                para construir sistemas resilientes e escaláveis.
+            </p>
+            
+            <div class="blog-grid">
+                <article class="blog-card featured">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250/4f46e5/ffffff?text=SRE+Best+Practices" alt="SRE Best Practices">
+                        <div class="blog-category">SRE</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">
+                                <i class="fas fa-calendar"></i> 15 Jan 2024
+                            </span>
+                            <span class="blog-read-time">
+                                <i class="fas fa-clock"></i> 8 min
+                            </span>
+                        </div>
+                        <h3>Implementando SRE: Da Teoria à Prática</h3>
+                        <p>
+                            Como implementar práticas de Site Reliability Engineering em organizações 
+                            de diferentes tamanhos, desde startups até grandes corporações.
+                        </p>
+                        <a href="blog.html#article-1" class="blog-read-more">
+                            Ler artigo <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250/06b6d4/ffffff?text=Cloud+Architecture" alt="Cloud Architecture">
+                        <div class="blog-category">Cloud</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">
+                                <i class="fas fa-calendar"></i> 10 Jan 2024
+                            </span>
+                            <span class="blog-read-time">
+                                <i class="fas fa-clock"></i> 6 min
+                            </span>
+                        </div>
+                        <h3>Arquiteturas Cloud Resilientes</h3>
+                        <p>
+                            Estratégias para projetar arquiteturas cloud que suportam alta disponibilidade 
+                            e recuperação rápida de falhas.
+                        </p>
+                        <a href="blog.html#article-2" class="blog-read-more">
+                            Ler artigo <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250/10b981/ffffff?text=Monitoring" alt="Monitoring">
+                        <div class="blog-category">Observability</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">
+                                <i class="fas fa-calendar"></i> 5 Jan 2024
+                            </span>
+                            <span class="blog-read-time">
+                                <i class="fas fa-clock"></i> 10 min
+                            </span>
+                        </div>
+                        <h3>Observabilidade: Além do Monitoramento</h3>
+                        <p>
+                            A diferença entre monitoramento tradicional e observabilidade moderna, 
+                            e como implementar uma estratégia completa.
+                        </p>
+                        <a href="blog.html#article-3" class="blog-read-more">
+                            Ler artigo <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="blog-cta">
+                <a href="blog.html" class="btn btn-primary">
+                    <i class="fas fa-book-open"></i> Ver Todos os Artigos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Vamos conversar!</h3>
+                    <p>Estou sempre aberta a novas oportunidades e projetos interessantes. Entre em contato comigo!</p>
+                    
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>seu-email@exemplo.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <p>linkedin.com/in/analuizaprimo</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <div>
+                                <h4>GitHub</h4>
+                                <p>github.com/aLuizab</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Seu Nome" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Seu Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Assunto" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Sua Mensagem" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Ana Luiza Primo. Todos os direitos reservados.</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/analuizaprimo/" target="_blank">LinkedIn</a>
+                    <a href="https://github.com/aLuizab" target="_blank">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
