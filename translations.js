@@ -47,17 +47,32 @@ const translations = {
         
         // Projects Section
         'projects.title': 'Projetos em Destaque',
+        'projects.project1.title': 'E-commerce Platform',
+        'projects.project1.description': 'Plataforma completa de e-commerce com painel administrativo, sistema de pagamentos e gestão de produtos.',
+        'projects.project2.title': 'Task Management App',
+        'projects.project2.description': 'Aplicativo de gerenciamento de tarefas com funcionalidades avançadas de organização e colaboração.',
+        'projects.project3.title': 'Weather Dashboard',
+        'projects.project3.description': 'Dashboard interativo para visualização de dados meteorológicos com gráficos e previsões.',
         
         // Blog Section
         'blog.title': 'Blog & Artigos',
         'blog.description': 'Compartilho conhecimentos sobre SRE, Cloud Engineering, DevOps e as melhores práticas para construir sistemas resilientes e escaláveis.',
         'blog.readMore': 'Ler artigo',
         'blog.viewAll': 'Ver Todos os Artigos',
+        'blog.article1.title': 'Implementando SRE: Da Teoria à Prática',
+        'blog.article1.description': 'Como implementar práticas de Site Reliability Engineering em organizações de diferentes tamanhos, desde startups até grandes corporações.',
+        'blog.article2.title': 'Arquiteturas Cloud Resilientes',
+        'blog.article2.description': 'Estratégias para projetar arquiteturas cloud que suportam alta disponibilidade e recuperação rápida de falhas.',
+        'blog.article3.title': 'Observabilidade: Além do Monitoramento',
+        'blog.article3.description': 'A diferença entre monitoramento tradicional e observabilidade moderna, e como implementar uma estratégia completa.',
         
         // Contact Section
         'contact.title': 'Entre em Contato',
         'contact.subtitle': 'Vamos conversar!',
         'contact.description': 'Estou sempre aberta a novas oportunidades e projetos interessantes. Entre em contato comigo!',
+        'contact.email': 'Email',
+        'contact.linkedin': 'LinkedIn',
+        'contact.github': 'GitHub',
         'contact.form.name': 'Seu Nome',
         'contact.form.email': 'Seu Email',
         'contact.form.subject': 'Assunto',
@@ -115,17 +130,32 @@ const translations = {
         
         // Projects Section
         'projects.title': 'Featured Projects',
+        'projects.project1.title': 'E-commerce Platform',
+        'projects.project1.description': 'Complete e-commerce platform with administrative panel, payment system, and product management.',
+        'projects.project2.title': 'Task Management App',
+        'projects.project2.description': 'Task management application with advanced organization and collaboration features.',
+        'projects.project3.title': 'Weather Dashboard',
+        'projects.project3.description': 'Interactive dashboard for weather data visualization with charts and forecasts.',
         
         // Blog Section
         'blog.title': 'Blog & Articles',
         'blog.description': 'I share knowledge about SRE, Cloud Engineering, DevOps, and best practices for building resilient and scalable systems.',
         'blog.readMore': 'Read article',
         'blog.viewAll': 'View All Articles',
+        'blog.article1.title': 'Implementing SRE: From Theory to Practice',
+        'blog.article1.description': 'How to implement Site Reliability Engineering practices in organizations of different sizes, from startups to large corporations.',
+        'blog.article2.title': 'Resilient Cloud Architectures',
+        'blog.article2.description': 'Strategies for designing cloud architectures that support high availability and rapid failure recovery.',
+        'blog.article3.title': 'Observability: Beyond Monitoring',
+        'blog.article3.description': 'The difference between traditional monitoring and modern observability, and how to implement a complete strategy.',
         
         // Contact Section
         'contact.title': 'Get In Touch',
         'contact.subtitle': 'Let\'s talk!',
         'contact.description': 'I\'m always open to new opportunities and interesting projects. Get in touch with me!',
+        'contact.email': 'Email',
+        'contact.linkedin': 'LinkedIn',
+        'contact.github': 'GitHub',
         'contact.form.name': 'Your Name',
         'contact.form.email': 'Your Email',
         'contact.form.subject': 'Subject',
@@ -177,6 +207,59 @@ function switchLanguage(lang) {
             if (translations[lang] && translations[lang][key]) {
                 link.textContent = translations[lang][key];
             }
+        } else if (href.includes('blog.html')) {
+            if (translations[lang] && translations[lang]['nav.blog']) {
+                link.textContent = translations[lang]['nav.blog'];
+            }
+        }
+    });
+    
+    // Update placeholders for form inputs
+    const nameInput = document.querySelector('input[name="name"]');
+    const emailInput = document.querySelector('input[name="email"]');
+    const subjectInput = document.querySelector('input[name="subject"]');
+    const messageTextarea = document.querySelector('textarea[name="message"]');
+    const submitButton = document.querySelector('.contact-form .btn-primary');
+    
+    if (nameInput && translations[lang]['contact.form.name']) {
+        nameInput.placeholder = translations[lang]['contact.form.name'];
+    }
+    if (emailInput && translations[lang]['contact.form.email']) {
+        emailInput.placeholder = translations[lang]['contact.form.email'];
+    }
+    if (subjectInput && translations[lang]['contact.form.subject']) {
+        subjectInput.placeholder = translations[lang]['contact.form.subject'];
+    }
+    if (messageTextarea && translations[lang]['contact.form.message']) {
+        messageTextarea.placeholder = translations[lang]['contact.form.message'];
+    }
+    if (submitButton && translations[lang]['contact.form.send']) {
+        submitButton.textContent = translations[lang]['contact.form.send'];
+    }
+    
+    // Update contact section labels
+    document.querySelectorAll('.contact-item h4').forEach((label, index) => {
+        const keys = ['contact.email', 'contact.linkedin', 'contact.github'];
+        if (keys[index] && translations[lang][keys[index]]) {
+            label.textContent = translations[lang][keys[index]];
+        }
+    });
+    
+    // Update blog section
+    const blogIntro = document.querySelector('.blog-intro');
+    if (blogIntro && translations[lang]['blog.description']) {
+        blogIntro.textContent = translations[lang]['blog.description'];
+    }
+    
+    const blogCtaButton = document.querySelector('.blog-cta .btn');
+    if (blogCtaButton && translations[lang]['blog.viewAll']) {
+        blogCtaButton.innerHTML = `<i class="fas fa-book-open"></i> ${translations[lang]['blog.viewAll']}`;
+    }
+    
+    // Update read more links
+    document.querySelectorAll('.blog-read-more').forEach(link => {
+        if (translations[lang]['blog.readMore']) {
+            link.innerHTML = `${translations[lang]['blog.readMore']} <i class="fas fa-arrow-right"></i>`;
         }
     });
     
